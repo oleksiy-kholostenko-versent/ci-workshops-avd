@@ -86,6 +86,15 @@ local_users:
   sha512_password: $6$arista$vW2V8OqvI3pNVbndi0WGXusb3CfcFcs54lyL4gsXgkg09PqWVx1Imda67AqCsdV5NRPeoA4xivZH2hE4LodqM.
   ssh_key: ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCksfXQhxVU+2tfukHom+/hthb1xObwz8n9t+wrHqas9j9RWUDbnP4bp+MXynvC4RhnOMpcAaSzI5VmK/FbUpgJ1INC7SA3/d27xxqmVR0xKJXwQfgruqv3yMD0HhDgJSp0UORcMzIi/muJXJfLivRs7NyuPAyZxLATcNmb19KtbxoUc+6J14mJ3UFTHS0qsj+g91/lIMKFaijh3GX6SjRUwzkh/G9Ep33MSCN9OoqS8CRRHguKkV1t3FaaEDFzZYMIgRmxQIbBMXQi1HrtPDi13RcSWEghRPz3lfRFRCLO+hwOQn52A0aSSmPBb+pJCXTSEC1eZf3KuIhSP2fqzT+z
     arista@melb-auto-workshop-13-2e419c35-eos
+logging:
+  vrfs:
+  - name: default
+    source_interface: Management0
+    hosts:
+    - name: 10.200.0.108
+      protocol: udp
+    - name: 10.200.1.108
+      protocol: udp
 management_api_http:
   enable_https: true
   enable_vrfs:
